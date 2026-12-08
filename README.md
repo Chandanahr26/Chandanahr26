@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Chandana! 👋
 
-<!--
-**Chandanahr26/Chandanahr26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student | Computer Science
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning programming and development.
+- 💻 Interested in software development.
+- 🚀 Exploring Git and GitHub.
+- 🎯 Improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+- C
+- C++
+- Python
+
+## Tools
+- VS Code
+- Git
+- GitHub
+- 
+## Goals
+Learning, building and growing as a developer!
