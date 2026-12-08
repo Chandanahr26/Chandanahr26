@@ -17,6 +17,6 @@
 - VS Code
 - Git
 - GitHub
-- 
+  
 ## Goals
 Learning, building and growing as a developer!
